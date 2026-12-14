@@ -7,7 +7,7 @@ Desenvolvido por **Edegar Junior**. Ponto de retomada; atualizar conforme avanç
 ## ✅ Concluído
 
 ### Design system online (GitHub Pages)
-- **URL pública:** https://eddie-facialacademy.github.io/facialclass-design-system/
+- **URL pública:** https://jubiralhaa.github.io/facialclass-design-system/
 - Repo público `facialclass-design-system` (conta `Eddie-FacialAcademy`), branch `main`, `index.html` na raiz.
 - `index.html`: showcase self-contained, dark/light automático + toggle, click-to-copy, **copiar/baixar SVG** de logos+ícones, **download PNG** dos gradientes.
 

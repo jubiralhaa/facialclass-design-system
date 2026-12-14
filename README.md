@@ -7,7 +7,7 @@ Desenvolvido por **Edegar Junior**.
 ## Entregas
 
 - **index.html**: design system reutilizável (showcase navegável): paleta (institucional + derivada), temas **dark/light**, tipografia (Silka), **gradientes**, **ícones** (Phosphor Thin, copiar SVG), **logos** (copiar/baixar SVG) e sistema de **botões** (variantes/tamanhos/estados; CTA preenchido via token theme-aware **`--cta`**). Click-to-copy em cores, valores e código; download PNG dos gradientes.
-  - 🌐 **Online (para compartilhar):** https://eddie-facialacademy.github.io/facialclass-design-system/ (GitHub Pages, repo público `facialclass-design-system`).
+  - 🌐 **Online (para compartilhar):** https://jubiralhaa.github.io/facialclass-design-system/ (GitHub Pages, repo público `facialclass-design-system`).
 
 ## Design System portátil (`design-system/`)
 

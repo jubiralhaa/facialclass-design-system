@@ -437,11 +437,11 @@ Dark é o padrão; `data-theme="light"` no `<html>` força claro; sem isso segue
 
 ## 11. Deploy / infra
 
-- **Repos:** `Eddie-FacialAcademy/facialclass-design-system` (irmão: `corporal-class-design-system`).
+- **Repos:** `jubiralhaa/facialclass-design-system` (cópia de `Eddie-FacialAcademy/facialclass-design-system`) (irmão: `corporal-class-design-system`).
 - **Hospedagem:** GitHub Pages, servindo o `index.html` self-contained da raiz. **Sem build/CI:** `git push` na `main` publica.
 - **Cache:** Pages (Fastly) tem `Cache-Control:max-age=600`; após push, propaga em ~1 a 3 min. No navegador, use hard refresh (Ctrl+Shift+R) ou query `?v=`.
 - **Git:** credencial via Git Credential Manager (sem token em arquivo); `.git` fora do OneDrive (`AppData\Local\gitdirs\`); EOL travado em LF (`.gitattributes`); `desktop.ini` ignorado.
-- **URL ao vivo:** https://eddie-facialacademy.github.io/facialclass-design-system/
+- **URL ao vivo:** https://jubiralhaa.github.io/facialclass-design-system/
 
 ---
 
